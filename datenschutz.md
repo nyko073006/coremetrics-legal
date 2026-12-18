@@ -8,7 +8,7 @@ Stand: 02.12.2026
 
 ## 1. Verantwortlicher
 
-Niklas J. Thaler  
+Niklas Julian Thaler  
 Hermann-Löns-Straße 10  
 89537 Giengen  
 Deutschland  
