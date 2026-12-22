@@ -12,7 +12,7 @@ Ich antworte selbst. Hilfreich sind dein iPhone-Modell, die iOS-Version und die 
 
 ### Brauche ich ein Konto?
 
-Nein. Die App legt beim ersten Start ein anonymes Konto an, ohne Namen und ohne E-Mail. Deine Trainings überstehen damit eine Neuinstallation, aber keinen Gerätewechsel. Wenn du das Gerät wechseln willst, tippe vorher in den Einstellungen unter „Konto“ auf „Mit Apple registrieren“.
+Nein. Die App legt beim ersten Start ein anonymes Konto an, ohne Namen und ohne E-Mail. Bereits hochgeladene Trainings überstehen damit eine Neuinstallation, aber keinen Gerätewechsel. Auch mit „Mit Apple registrieren“ kannst du dich auf einem neuen iPhone derzeit nicht wieder anmelden. Deine Daten bleiben auf dem Server, die App auf dem neuen iPhone zeigt sie aber nicht. Schreib mir vor dem Wechsel, dann schaue ich, ob ich sie übertragen kann.
 
 ### Wie lösche ich meine Daten?
 
